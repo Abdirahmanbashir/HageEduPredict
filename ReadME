@@ -1,17 +1,17 @@
-HageEduPredict – AI-Powered Student Performance Prediction System
+# HageEduPredict – AI-Powered Student Performance Prediction System
 
 HageEduPredict is an AI-powered student performance prediction and early-warning system. It uses machine learning to estimate students' final academic grades and identify students who may be at risk of academic failure.
 
 The project aims to support educators and academic institutions by providing data-driven insights that can help them identify students who may need additional academic support.
 
-Project Objectives
+## Project Objectives
 
 - Predict students' final grades using academic, personal, and social information.
 - Identify students who may be at risk of failing.
 - Provide an early-warning mechanism that can support timely academic intervention.
 - Present prediction results through an interactive web dashboard.
 
-Main Features
+## Main Features
 
 - **Student assessment:** Enter student information through a structured web form.
 - **Grade prediction:** Estimate a student's final grade on a 0–20 scale.
@@ -19,9 +19,9 @@ Main Features
 - **Prediction dashboard:** Display prediction results and student-related analytics.
 - **Early-warning support:** Highlight students who may require additional academic attention.
 
-Technologies Used
+## Technologies Used
 
-Machine Learning and Backend
+### Machine Learning and Backend
 
 - Python
 - Pandas and NumPy for data processing
@@ -94,23 +94,23 @@ The data was divided into training and testing sets using an 80:20 split, with a
 
 ### Regression results
 
-| Model | Test MAE | Test RMSE | Test R² |
-|---|---:|---:|---:|
-| Linear Regression | 2.156 | 2.862 | 0.160 |
-| Random Forest | 2.050 | 2.813 | 0.189 |
-| Gradient Boosting | 2.080 | 2.810 | 0.190 |
+| Model             | Test MAE | Test RMSE | Test R² |
+| ----------------- | -------- | --------- | ------- |
+| Linear Regression | 2.156    | 2.862     | 0.160   |
+| Random Forest     | 2.050    | 2.813     | 0.189   |
+| Gradient Boosting | 2.080    | 2.810     | 0.190   |
 
 ### Classification results
 
 The selected Logistic Regression classifier was evaluated on the held-out test set using a threshold of 0.40.
 
-| Metric | Test result |
-|---|---:|
-| Accuracy | 0.754 |
-| Precision | 0.357 |
-| Recall | 0.750 |
-| F1-score | 0.484 |
-| ROC-AUC | 0.776 |
+| Metric    | Test result |
+| --------- | ----------- |
+| Accuracy  | 0.754       |
+| Precision | 0.357       |
+| Recall    | 0.750       |
+| F1-score  | 0.484       |
+| ROC-AUC   | 0.776       |
 
 The model identified 15 of the 20 at-risk students in the test set. It also produced false-positive predictions, which means some students classified as at risk were not actually below the failure threshold.
 
@@ -145,7 +145,7 @@ uvicorn backend.app.main:app --reload
 
 The API documentation is available at:
 
-http://127.0.0.1:8000/docs
+[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
 ### 2. Start the frontend
 
@@ -159,7 +159,7 @@ npm run dev
 
 Open the dashboard at:
 
-http://localhost:5173/
+[http://localhost:5173/](http://localhost:5173/)
 
 Keep both development servers running while using the application.
 
@@ -213,13 +213,13 @@ INSA_CapstoneProject/
 - Conduct usability testing with educators and academic institutions.
 - Monitor model performance and evaluate potential bias across student groups.
 
- Responsible Use
+## Responsible Use
 
-HageEduPredict is an academic decision-support . Its predictions should be considered alongside teacher observations, student circumstances, and other relevant academic information.
+HageEduPredict is an academic decision-support system. Its predictions should be considered alongside teacher observations, student circumstances, and other relevant academic information.
 
 An at-risk prediction should be treated as an indication that further assessment may be useful, not as a definitive judgment about a student's ability or future performance.
 
-Project Information
+## Project Information
 
 **Project:** HageEduPredict – AI-Powered Student Performance Prediction System  
 **Project Area:** Artificial Intelligence and Machine Learning  
