@@ -1,17 +1,17 @@
-# HageEduPredict – AI-Powered Student Performance Prediction System
+HageEduPredict – AI-Powered Student Performance Prediction System
 
 HageEduPredict is an AI-powered student performance prediction and early-warning system. It uses machine learning to estimate students' final academic grades and identify students who may be at risk of academic failure.
 
 The project aims to support educators and academic institutions by providing data-driven insights that can help them identify students who may need additional academic support.
 
-## Project Objectives
+Project Objectives
 
 - Predict students' final grades using academic, personal, and social information.
 - Identify students who may be at risk of failing.
 - Provide an early-warning mechanism that can support timely academic intervention.
 - Present prediction results through an interactive web dashboard.
 
-## Main Features
+Main Features
 
 - **Student assessment:** Enter student information through a structured web form.
 - **Grade prediction:** Estimate a student's final grade on a 0–20 scale.
@@ -19,9 +19,9 @@ The project aims to support educators and academic institutions by providing dat
 - **Prediction dashboard:** Display prediction results and student-related analytics.
 - **Early-warning support:** Highlight students who may require additional academic attention.
 
-## Technologies Used
+Technologies Used
 
-### Machine Learning and Backend
+Machine Learning and Backend
 
 - Python
 - Pandas and NumPy for data processing
@@ -213,13 +213,13 @@ INSA_CapstoneProject/
 - Conduct usability testing with educators and academic institutions.
 - Monitor model performance and evaluate potential bias across student groups.
 
-## Responsible Use
+ Responsible Use
 
-HageEduPredict is an academic decision-support prototype. Its predictions should be considered alongside teacher observations, student circumstances, and other relevant academic information.
+HageEduPredict is an academic decision-support . Its predictions should be considered alongside teacher observations, student circumstances, and other relevant academic information.
 
 An at-risk prediction should be treated as an indication that further assessment may be useful, not as a definitive judgment about a student's ability or future performance.
 
-## Project Information
+Project Information
 
 **Project:** HageEduPredict – AI-Powered Student Performance Prediction System  
 **Project Area:** Artificial Intelligence and Machine Learning  
