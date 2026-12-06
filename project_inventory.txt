@@ -1,0 +1,102 @@
+backend
+    app
+        api
+     
+        schemas
+            
+            student.py
+      
+        main.py
+   
+data
+    processed
+        X_test.csv
+        X_train.csv
+        y_test.csv
+        y_train.csv
+    raw
+        dataset_files
+            student.txt
+            student-mat.csv
+            student-merge.R
+            student-por.csv
+        extracted
+            .student.zip_old
+            student.zip
+        .student.zip_old
+        student.zip
+        student-mat.csv
+        student-por.csv
+docs
+    figures
+        absences_vs_grade.png
+        final_classifier_confusion_matrix.png
+        grade_distribution.png
+        gradient_boosting_actual_vs_predicted.png
+        gradient_boosting_confusion_matrix.png
+        gradient_boosting_residuals.png
+        linear_regression_actual_vs_predicted.png
+        linear_regression_residuals.png
+        logistic_regression_confusion_matrix.png
+        pass_fail_distribution.png
+        random_forest_actual_vs_predicted.png
+        random_forest_confusion_matrix.png
+        random_forest_residuals.png
+        studytime_vs_grade.png
+frontend
+    public
+        favicon.svg
+        icons.svg
+    src
+        assets
+            hero.png
+            react.svg
+            vite.svg
+        App.css
+        App.jsx
+        index.css
+        main.jsx
+    .gitignore
+    .oxlintrc.json
+    index.html
+    package.json
+    package-lock.json
+    README.md
+    vite.config.js
+ml
+    evaluation
+        classification_cv_results.csv
+        classification_results.csv
+        cross_validation_results.csv
+        evaluate_final_classifier.py
+        evaluate_models.py
+        final_classifier_predictions.csv
+        gradient_boosting_classification_predictions.csv
+        gradient_boosting_predictions.csv
+        linear_regression_predictions.csv
+        logistic_regression_classification_predictions.csv
+        model_comparison.csv
+        random_forest_classification_predictions.csv
+        random_forest_predictions.csv
+        test_set_results.csv
+        threshold_comparison.csv
+        tune_classification_threshold.py
+    preprocessing
+        preprocessing
+        prepare_data.py
+    saved_models
+        gradient_boosting.joblib
+        gradient_boosting_classifier.joblib
+        linear_regression.joblib
+        logistic_regression_classifier.joblib
+        random_forest.joblib
+        random_forest_classifier.joblib
+    training
+        train_classification.py
+        train_models.py
+notebooks
+    01_data_exploration.py
+    02_data_visualization.py
+tests
+ReadME
+requirements.txt
